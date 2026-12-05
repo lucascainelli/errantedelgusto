@@ -177,6 +177,11 @@ ${FOOTER()}
 // ---------- blocchi ----------
 const imgTag = (src, alt, cls = '') => (src ? `<img src="${esc(u(src))}" alt="${esc(alt)}" loading="lazy" decoding="async"${cls ? ` class="${cls}"` : ''}>` : '');
 
+// pulsante "Aggiungi ai preferiti" di Google (Ricerca)
+const PREFERITI = `<div class="pref" data-pagefind-ignore><p>Ritrova Errante del Gusto più spesso su Google</p>
+<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+<div google-favorites-btn data-lang="it"></div></div>`;
+
 const FORM_NEWSLETTER = `<div class="nl-box">
   <p class="nl-k">Newsletter</p>
   <p class="nl-t">Ricevi la Newsletter di Errante del Gusto</p>
@@ -262,7 +267,7 @@ function paginaAssaggio(a, nomeCat) {
         <div class="flex flex-wrap gap-4 text-sm text-gray-600">${meta.join('')}</div>
       </div>
       <div class="border-t-2 border-amber-100 my-8"></div>
-      <div class="prose-edg mb-8">${a.html}${FIRMA}${v && RUBRICHE_VOTO.includes(a.rubrica?.slug) ? boxQuint() : ''}${a.rubrica?.slug === 'pizza-in-pagella' ? boxMappa(a) : ''}${boxShare(a)}${FORM_NEWSLETTER}</div>
+      <div class="prose-edg mb-8">${a.html}${FIRMA}${v && RUBRICHE_VOTO.includes(a.rubrica?.slug) ? boxQuint() : ''}${a.rubrica?.slug === 'pizza-in-pagella' ? boxMappa(a) : ''}${boxShare(a)}${FORM_NEWSLETTER}${PREFERITI}</div>
       ${tag}
     </div>
   </article></div></main>`;
@@ -282,7 +287,7 @@ function paginaStandard(a, nomeCat) {
     <div class="art-cats">${cats.map((c) => `<a href="${u(`/category/${c.slug}/`)}">${esc(c.nome)}</a>`).join(' | ')}</div>
     <h1 data-pagefind-meta="title">${esc(a.titolo)}</h1>
     <div class="art-meta">Di Luca Scainelli &nbsp;•&nbsp; <time datetime="${dataISO(a.data)}">${dataIT(a.data)}</time></div>
-    <div class="prose-edg">${a.html}${FIRMA}${boxShare(a)}${FORM_NEWSLETTER}</div>
+    <div class="prose-edg">${a.html}${FIRMA}${boxShare(a)}${FORM_NEWSLETTER}${PREFERITI}</div>
     ${tag}
   </div></main>`;
   return pagina({
@@ -384,6 +389,7 @@ function home(P, nomeCat) {
       <div class="absolute -bottom-12 -right-12 text-[25rem] font-black opacity-[0.03] italic text-stone-100 pointer-events-none">60</div></div></div></section>
 
   ${newsletterHome()}
+  ${PREFERITI}
 </main>`;
   return pagina({
     titolo: 'Errante del Gusto — Luca Scainelli',
