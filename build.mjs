@@ -178,9 +178,7 @@ ${FOOTER()}
 const imgTag = (src, alt, cls = '') => (src ? `<img src="${esc(u(src))}" alt="${esc(alt)}" loading="lazy" decoding="async"${cls ? ` class="${cls}"` : ''}>` : '');
 
 // pulsante "Aggiungi ai preferiti" di Google (Ricerca)
-const PREFERITI = `<div class="pref" data-pagefind-ignore><p>Ritrova Errante del Gusto più spesso su Google</p>
-<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
-<div google-favorites-btn data-lang="it"></div></div>`;
+const PREFERITI = `<div class="pref" data-pagefind-ignore><script async src="https://news.google.com/swg/js/v1/publisher.js"></script><div google-favorites-btn data-lang="it"></div></div>`;
 
 const FORM_NEWSLETTER = `<div class="nl-box">
   <p class="nl-k">Newsletter</p>
@@ -201,7 +199,7 @@ function boxShare(a) {
 <a class="edg-share__btn edg-share__btn--fb" href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener">Facebook</a>
 <a class="edg-share__btn edg-share__btn--x" href="https://x.com/intent/tweet?text=${t}&url=${url}" target="_blank" rel="noopener">X</a>
 <button class="edg-share__btn edg-share__btn--copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='Copiato!'})">Copia link</button>
-</div></div>`;
+</div>${PREFERITI}</div>`;
 }
 
 const FIRMA = `<p class="firma">di <strong>Luca Scainelli</strong> – Errante del Gusto</p>`;
@@ -267,7 +265,7 @@ function paginaAssaggio(a, nomeCat) {
         <div class="flex flex-wrap gap-4 text-sm text-gray-600">${meta.join('')}</div>
       </div>
       <div class="border-t-2 border-amber-100 my-8"></div>
-      <div class="prose-edg mb-8">${a.html}${FIRMA}${v && RUBRICHE_VOTO.includes(a.rubrica?.slug) ? boxQuint() : ''}${a.rubrica?.slug === 'pizza-in-pagella' ? boxMappa(a) : ''}${boxShare(a)}${FORM_NEWSLETTER}${PREFERITI}</div>
+      <div class="prose-edg mb-8">${a.html}${FIRMA}${v && RUBRICHE_VOTO.includes(a.rubrica?.slug) ? boxQuint() : ''}${a.rubrica?.slug === 'pizza-in-pagella' ? boxMappa(a) : ''}${boxShare(a)}${FORM_NEWSLETTER}</div>
       ${tag}
     </div>
   </article></div></main>`;
@@ -287,7 +285,7 @@ function paginaStandard(a, nomeCat) {
     <div class="art-cats">${cats.map((c) => `<a href="${u(`/category/${c.slug}/`)}">${esc(c.nome)}</a>`).join(' | ')}</div>
     <h1 data-pagefind-meta="title">${esc(a.titolo)}</h1>
     <div class="art-meta">Di Luca Scainelli &nbsp;•&nbsp; <time datetime="${dataISO(a.data)}">${dataIT(a.data)}</time></div>
-    <div class="prose-edg">${a.html}${FIRMA}${boxShare(a)}${FORM_NEWSLETTER}${PREFERITI}</div>
+    <div class="prose-edg">${a.html}${FIRMA}${boxShare(a)}${FORM_NEWSLETTER}</div>
     ${tag}
   </div></main>`;
   return pagina({

@@ -115,4 +115,6 @@ a{color:inherit}
 .pop-l a{margin-right:10px;font-weight:700;color:#1d9e75;text-decoration:none;font-size:.85rem}
 .luogo{cursor:pointer}
 
-.pref{display:flex;flex-direction:column;align-items:center;gap:10px;margin:28px auto;text-align:center;font-size:.9rem;color:#4a5568}.pref p{margin:0}
+.pref{display:flex;justify-content:center;margin:24px auto}
+.edg-share .pref{margin:0 0 0 auto}
+@media(max-width:700px){.edg-share .pref{margin:0}}
