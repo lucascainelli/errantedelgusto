@@ -351,10 +351,10 @@ function home(P, nomeCat) {
     ${box(u('/ordine/'), 'from-green-600 to-emerald-800', '/img/home/logo-ordine.webp', '', "L'Ordine della Margherita", 'Il club dei votatori<br>di pizza. Entra e giudica.', 'Vota', 'text-emerald-700', 'group-hover:-rotate-3')}
   </div></div></section>
 
-  <section class="py-20 bg-amber-50/30 text-left"><div class="max-w-5xl mx-auto px-4">${martedi ? `
+  <section class="py-8 md:py-20 bg-amber-50/30 text-left"><div class="max-w-5xl mx-auto px-4">${martedi ? `
     <div class="bg-white rounded-[3rem] overflow-hidden shadow-xl flex flex-col md:flex-row border border-amber-100">
-      <div class="md:w-1/2 min-h-[400px]">${imgTag(martedi.copertina, martedi.altCopertina, 'w-full h-full object-cover')}</div>
-      <div class="md:w-1/2 p-12 flex flex-col justify-center">
+      <div class="md:w-1/2 md:min-h-[400px]">${imgTag(martedi.copertina, martedi.altCopertina, 'w-full h-full object-cover')}</div>
+      <div class="md:w-1/2 p-7 md:p-12 flex flex-col justify-center">
         <span class="text-amber-600 font-bold uppercase tracking-[0.3em] text-[10px] mb-4">L'appuntamento fisso · ${dataTrattini(martedi.data)}</span>
         <h2 class="text-4xl font-black text-gray-900 mb-6 italic uppercase tracking-tighter leading-none">Il Martedì</h2>
         <h3 class="text-2xl font-serif text-gray-700 mb-6 italic">${esc(martedi.titolo)}</h3>
@@ -362,7 +362,7 @@ function home(P, nomeCat) {
         <a href="${u(martedi.url)}" class="bg-gray-950 text-white px-8 py-3 rounded-xl font-bold uppercase text-[10px] tracking-widest self-start hover:bg-amber-600 transition-all">Leggi la storia</a>
       </div></div>` : ''}</div></section>
 
-  <section class="py-24 bg-white text-left"><div class="max-w-7xl mx-auto px-4"><div class="grid md:grid-cols-3 gap-12">
+  <section class="py-10 md:py-24 bg-white text-left"><div class="max-w-7xl mx-auto px-4"><div class="grid md:grid-cols-3 gap-12">
     <div><h2 class="text-2xl font-black italic uppercase mb-8 tracking-tighter">🍕 Pizza in Pagella</h2>${colonnaHTML(colonna('pizza-in-pagella'), '', 'text-amber-600', 'Vedi il voto', '', 'La prima pizza in pagella sta per arrivare…')}</div>
     <div><h2 class="text-2xl font-black italic uppercase mb-8 tracking-tighter">🍷 Il Nettare</h2>${colonnaHTML(colonna('vino-del-giovedi'), '', 'text-purple-700', 'Versa un calice', '', 'Il prossimo nettare del giovedì si sta scegliendo…')}</div>
     <div><h2 class="text-2xl font-black italic uppercase mb-8 tracking-tighter">⏰ Retrogusto</h2>${colonnaHTML(colonna('retrogusto'), '', 'text-gray-600', 'Ricorda il sapore', 'grayscale group-hover:grayscale-0', 'I sapori del passato si stanno raccogliendo…')}</div>
