@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs && npx tailwindcss -c tailwind.config.cjs -i assets/tw-src.css -o assets/tw.css --minify && npx pagefind --site . --output-subdir pagefind",
+    "build": "npx tailwindcss -c tailwind.config.cjs -i assets/tw-src.css -o assets/tw.css --minify && node build.mjs && npx pagefind --site . --output-subdir pagefind",
     "anteprima": "node build.mjs --con-programmati"
   },
   "dependencies": {

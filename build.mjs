@@ -327,7 +327,7 @@ function home(P, nomeCat) {
       </div></a>`;
   })() : '';
 
-  const box = (href, grad, img, imgCls, titolo, testo, bottone, btnCol, rot) => `<a href="${href}" target="_blank" rel="noopener" class="group bg-gradient-to-br ${grad} rounded-[3rem] p-10 flex items-center gap-8 shadow-2xl transition-all hover:-translate-y-1">
+  const box = (href, grad, img, imgCls, titolo, testo, bottone, btnCol, rot) => `<a href="${href}" target="_blank" rel="noopener" class="group bg-gradient-to-br ${grad} rounded-[3rem] p-8 lg:p-10 flex flex-col lg:flex-row items-center text-center lg:text-left gap-6 lg:gap-8 shadow-2xl transition-all hover:-translate-y-1">
       <img src="${u(img)}" class="w-32 shadow-2xl ${rot} transition-transform ${imgCls}" alt="${esc(titolo)}">
       <div class="text-white"><h3 class="text-3xl font-black italic uppercase tracking-tighter mb-2 leading-none">${titolo}</h3>
       <p class="text-white/90 text-sm mb-4 font-serif italic leading-snug">${testo}</p>
