@@ -1,6 +1,6 @@
 ---
 titolo: "Il Barba, la pizza in tutte le maniere"
-data: 2026-12-22T05:00:00
+data: 2026-12-29T05:00:00
 categorie: ["Dolcevita"]
 tag: ["bergamo", "daniel bertino", "il barba", "martedi", "pizza napoletana", "pizzeria"]
 sommario: "A Bergamo, una pizzeria con personale preparato e un titolare che conosce la materia prima. Napoletana, ruota di carro e croccante in doppia cottura"
