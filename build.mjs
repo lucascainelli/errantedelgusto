@@ -162,6 +162,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:title" content="${esc(titolo)}"><meta property="og:description" content="${esc(descrizione)}"><meta property="og:url" content="${SITO}${url}">
 ${ogImg ? `<meta property="og:image" content="${ogImg}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${ogImg}">` : ''}
 <link rel="stylesheet" href="${u('/assets/tw.css')}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap">
 <link rel="stylesheet" href="${u('/assets/site.css')}">
 ${extraHead}
 </head>
