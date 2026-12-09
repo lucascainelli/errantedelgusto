@@ -6,6 +6,7 @@ tag: ["grissino", "brezel", "lievito madre", "snack", "stile tedesco", "mago mer
 rubrica: "Tesori della Terra"
 voto: 40
 produttore: "Forneria Mago Merlini S.r.l."
+negozio: "Italmark Sovere"
 data_assaggio: 2026-12-09
 sommario: "Brezel il grissino stile tedesco di Mago Merlini: croccanti, saporiti il giusto, uno tira l'altro. Richiamano birra o vino. Voto 40."
 copertina: "/img/2026/12/brezel-il-grissino-mago-merlini-confezione.webp"
