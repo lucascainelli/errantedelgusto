@@ -1,7 +1,7 @@
 ---
 titolo: "Dolce & Salato, la pizza nata da una laurea abbandonata"
 data: 2026-12-16T05:00:00
-categorie: ["Pizza in Pagella"]
+categorie: ["Essenza di Grano", "Pizza in Pagella"]
 tag: ["ardesio", "ponte seghe", "val seriana", "dolce e salato"]
 rubrica: "Pizza in Pagella"
 voto: 60
