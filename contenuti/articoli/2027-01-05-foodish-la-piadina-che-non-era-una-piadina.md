@@ -4,12 +4,12 @@ data: 2027-01-05T05:00:00
 categorie: ["Dolcevita"]
 tag: ["editoriale", "foodish", "piadina", "rimini", "televisione", "martedi"]
 sommario: "Una gara sulla piadina di Rimini, e a vincere è una sfoglia che con la piadina c'entra poco. Se cambi la ricetta, non stai più giocando alla stessa gara."
-copertina: "/img/2026/12/foodish-piadina-crescia-sfogliata.webp"
-alt_copertina: "Crescia sfogliata marchigiana piegata su un tagliere di legno, con pomodorini e un canovaccio a quadri sullo sfondo"
+copertina: "/img/2026/12/foodish-piadina-copertina.webp"
+alt_copertina: "Piadina romagnola tagliata a metà, farcita con prosciutto crudo, squacquerone e rucola, su un vassoio di carta"
 slug: "foodish-la-piadina-che-non-era-una-piadina"
 ---
 
-Foodish non l'avevo mai guardato. Il programma di Joe Bastianich su Tv8 mi stava antipatico già dal nome. Una parola che non vuol dire niente, buona per un hashtag.
+Foodish non l'avevo mai guardato. Il programma di Joe Bastianich sui canali Sky mi stava antipatico già dal nome. Una parola che non vuol dire niente, buona per un hashtag.
 
 L'altra sera però mi sono fermato sul canale. Si parlava di piadina, e si parlava di Rimini. Io in quella zona ci passo una parte della vita, e volevo vedere dove andava ad assaggiare.
 
