@@ -7,6 +7,7 @@ sommario: "Sabato 23 gennaio a Bergamo, tavola da Il Barba. C'è posto anche per
 copertina: "/img/2026/12/il-barba-bergamo-pizza-napoletana-basilico.webp"
 alt_copertina: "Pizza napoletana con cornicione alto e leopardato, pomodoro, mozzarella e basilico fresco, Il Barba, Bergamo"
 slug: "ordine-della-margherita"
+bozza: true
 ---
 
 L'Ordine della Margherita è un gruppo di amici che va per pizzerie, mangia e vota. Ci chiamiamo Cavalieri e Dame, io faccio il Gran Maestro: scelgo il locale, prenoto, tengo i conti dei punteggi.
