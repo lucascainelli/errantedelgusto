@@ -1,12 +1,12 @@
 ---
 titolo: "Granaccia e aglio di Vessalico: la Liguria non è terra di soli bianchi"
-data: 2026-12-17T05:00:00
+data: 2026-12-15T05:00:00
 categorie: ["Nettare di Vite"]
-tag: ["granaccia", "grenache", "liguria", "quiliano", "granaccia & rossi di liguria", "vite in riviera", "rossi liguri", "ormeasco di pornassio", "aglio di vessalico"]
-sommario: "A Quiliano la 21a edizione di Granaccia & Rossi di Liguria: 60 cantine, oltre 200 etichette e un messaggio chiaro. In Liguria il rosso c'è, e si fa sentire. Come l'aglio"
-copertina: ""
+tag: ["granaccia", "grenache", "liguria", "quiliano", "granaccia & rossi di liguria", "vite in riviera", "rossi liguri", "ormeasco di pornassio", "aglio di vessalico", "martedi"]
+sommario: "Ero a Quiliano per la 21a edizione di Granaccia & Rossi di Liguria: 60 cantine, oltre 200 etichette e un messaggio chiaro. In Liguria il rosso c'è, e si fa sentire. Come l'aglio"
+copertina: "/img/2026/12/granaccia-rossi-di-liguria-quiliano.webp"
+alt_copertina: "Luca Scainelli con una treccia d'aglio di Vessalico davanti ai banchetti di festa con bottiglie di vino e uva, tra le pietre di un borgo ligure"
 slug: "granaccia-rossi-di-liguria-quiliano"
-bozza: true
 ---
 
 C'è chi torna dalla Liguria con la focaccia nello zaino. Io sono tornato con una treccia d'aglio di Vessalico in mano e un'idea fissa: qui il rosso c'è, e si fa sentire. Come l'aglio, del resto. Il giorno dopo te ne accorgi ancora.
@@ -15,7 +15,7 @@ Tra caruggi, pietre scaldate dal sole e banchetti di festa, la Granaccia è di c
 
 #### Quiliano, capitale dei rossi
 
-Il messaggio più chiaro è arrivato da Quiliano, nel Savonese, dove a fine novembre si è chiusa la 21a edizione di Granaccia & Rossi di Liguria: la Liguria non può essere considerata terra di soli bianchi. Lo dicono i numeri: 60 cantine da tutta la regione, oltre 200 etichette, 37 produttori in presenza e circa 25 al banco comune.
+A fine novembre ero a Quiliano, nel Savonese, per la 21a edizione di Granaccia & Rossi di Liguria. Il messaggio con cui si è chiusa è chiarissimo: la Liguria non può essere considerata terra di soli bianchi. Lo dicono i numeri: 60 cantine da tutta la regione, oltre 200 etichette, 37 produttori in presenza e circa 25 al banco comune. Altro che Vermentino e basta.
 
 Tre giorni, con un prologo in Alta Valle Arroscia sull'Ormeasco di Pornassio, ribattezzato «Rosso delle Alpi del Mare». Poi le masterclass di Jacopo Fanciulli: i rossi liguri con il pesce (sì, si può), le Granacce di tutta la Liguria con Saverio Russo e un viaggio «Oltre il Bianco», dal Dolceacqua al Rosso dei Colli di Luni.
 
