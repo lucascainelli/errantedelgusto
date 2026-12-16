@@ -1,6 +1,6 @@
 ---
 titolo: "Foodish e la piadina che non era una piadina"
-data: 2027-01-05T05:00:00
+data: 2027-01-12T05:00:00
 categorie: ["Dolcevita"]
 tag: ["editoriale", "foodish", "piadina", "rimini", "televisione", "martedi"]
 sommario: "Una gara sulla piadina di Rimini, e a vincere è una sfoglia che con la piadina c'entra poco. Se cambi la ricetta, non stai più giocando alla stessa gara."
