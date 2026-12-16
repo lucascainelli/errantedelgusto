@@ -333,13 +333,13 @@ function home(P, nomeCat) {
       <p class="text-white/90 text-sm mb-4 font-serif italic leading-snug">${testo}</p>
       <span class="bg-white ${btnCol} px-5 py-2 rounded-xl font-bold uppercase text-[10px] tracking-widest">${bottone}</span></div></a>`;
 
-  // card piccole della fascia "Il mondo dell'aglio" — più basse delle quattro grandi, così la gerarchia resta
-  const boxAglio = (href, segno, etichetta, titolo, testo, bottone) => `<a href="${href}" target="_blank" rel="noopener" class="group flex flex-col rounded-[2rem] border-2 border-[#c5a059]/40 bg-gradient-to-br from-[#4a3326] to-[#2b1d15] p-7 shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:border-[#c5a059] hover:from-[#5a3f2e] hover:to-[#33231a]">
-      <span class="w-12 h-12 mb-5 rounded-full bg-[#c5a059]/20 border border-[#c5a059]/60 flex items-center justify-center text-xl shrink-0 group-hover:scale-110 transition-transform duration-300">${segno}</span>
-      <span class="block text-[#c5a059] font-bold uppercase tracking-[0.25em] text-[9px] mb-2">${etichetta}</span>
-      <h3 class="text-2xl font-black italic uppercase tracking-tighter text-stone-50 leading-none mb-3">${titolo}</h3>
-      <p class="text-stone-300 text-sm font-serif italic leading-snug mb-6">${testo}</p>
-      <span class="mt-auto self-start bg-[#c5a059] text-[#2b1d15] px-5 py-2 rounded-xl font-bold uppercase text-[10px] tracking-widest group-hover:bg-stone-50 transition-colors">${bottone}</span></a>`;
+  // card della sezione "Il mondo dell'aglio"
+  const boxAglio = (href, segno, etichetta, titolo, testo, bottone) => `<a href="${href}" target="_blank" rel="noopener" class="group flex flex-col rounded-[2.5rem] border-2 border-[#c5a059]/35 bg-[#2b1d15] p-8 lg:p-10 shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:border-[#c5a059] hover:bg-[#241811]">
+      <span class="w-16 h-16 mb-7 rounded-full bg-[#c5a059]/15 border-2 border-[#c5a059]/50 flex items-center justify-center text-3xl shrink-0 group-hover:scale-110 group-hover:border-[#c5a059] transition-all duration-300">${segno}</span>
+      <span class="block text-[#c5a059] font-bold uppercase tracking-[0.3em] text-[10px] mb-3">${etichetta}</span>
+      <h3 class="text-2xl lg:text-3xl font-black italic uppercase tracking-tighter text-stone-50 leading-none mb-4">${titolo}</h3>
+      <p class="text-stone-300 text-[15px] font-serif italic leading-relaxed mb-8">${testo}</p>
+      <span class="mt-auto self-start bg-[#c5a059] text-[#2b1d15] px-6 py-3 rounded-xl font-bold uppercase text-[10px] tracking-widest group-hover:bg-stone-50 transition-colors">${bottone}</span></a>`;
 
   // Aglioteca apre il 1 gennaio 2027: dopo quella data la card cambia riga da sola
   const agliotecaAperta = new Date() >= new Date('2027-01-01T00:00:00');
@@ -365,20 +365,23 @@ function home(P, nomeCat) {
     ${box('https://vampiriitaliani.it/aderisci.html', 'from-violet-600 to-purple-800', '/img/home/il-morso.webp', '', 'Il Morso', 'La rivista dei soci sostenitori<br>di Vampiri Italiani.', 'Tesserati', 'text-violet-700', 'group-hover:-rotate-3')}
     ${box('https://vampiriitaliani.it/', 'from-red-600 to-rose-800', '/img/home/vampiri-italiani.webp', 'rounded-xl', 'Vampiri Italiani', 'La prima associazione italiana<br>di assaggiatori di aglio.', 'Scopri', 'text-red-700', 'group-hover:rotate-3')}
     ${box(u('/ordine/'), 'from-green-600 to-emerald-800', '/img/home/logo-ordine.webp', '', "L'Ordine della Margherita", 'Il club dei votatori<br>di pizza. Entra e giudica.', 'Vota', 'text-emerald-700', 'group-hover:-rotate-3')}
-  </div>
+  </div></div></section>
 
-  <div class="mt-14 pt-12 border-t border-[#c5a059]/20">
-    <div class="text-center mb-10">
-      <span class="block text-[#c5a059] font-bold uppercase tracking-[0.45em] text-[10px] mb-3">Il mondo dell'aglio</span>
-      <p class="text-stone-400 font-serif italic text-base">Tre strade che partono da Vampiri Italiani.</p>
+  <section class="py-20 md:py-28 bg-[#3d2b1f] border-y-4 border-[#c5a059]/40 relative overflow-hidden text-left">
+    <div class="absolute -top-24 -left-16 text-[26rem] leading-none pointer-events-none select-none opacity-[0.05] rotate-12">🧄</div>
+    <div class="max-w-7xl mx-auto px-4 relative z-10">
+      <div class="text-center mb-14">
+        <span class="block text-[#c5a059] font-bold uppercase tracking-[0.5em] text-[10px] mb-5">Dalla parte dell'aglio</span>
+        <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter italic text-stone-100 leading-none mb-6">Il mondo dell'aglio</h2>
+        <p class="text-stone-300 text-lg font-serif italic max-w-2xl mx-auto">Tre strade che partono da Vampiri Italiani: un congresso, un&rsquo;anteprima e un negozio.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        ${boxAglio('https://aglioteca.it/', '🧄', 'Il negozio', 'Aglioteca', agliotecaAperta ? 'Aglio italiano scelto per provenienza,<br>raccontato uno per uno.' : 'Aglio italiano scelto per provenienza.<br>Apre il 1 gennaio 2027.', agliotecaAperta ? 'Entra' : 'Lascia la mail')}
+        ${boxAglio(LINK_STATI_GENERALI, '🧛', 'Il congresso', 'Gli Stati Generali dei Vampiri', 'Il primo congresso italiano dell&rsquo;aglio.<br>Autunno 2027, sede da scegliere.', 'Scopri')}
+        ${boxAglio(LINK_BACIAMI_DOPO, '🌱', "L'anteprima", 'Baciami Dopo', 'L&rsquo;anteprima dell&rsquo;aglio nuovo.<br>Giugno 2027, ogni anno altrove.', 'Scopri')}
+      </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
-      ${boxAglio('https://aglioteca.it/', '🧄', 'Il negozio', 'Aglioteca', agliotecaAperta ? 'Aglio italiano scelto per provenienza,<br>raccontato uno per uno.' : 'Aglio italiano scelto per provenienza.<br>Apre il 1 gennaio 2027.', agliotecaAperta ? 'Entra' : 'Lascia la mail')}
-      ${boxAglio(LINK_STATI_GENERALI, '🧛', 'Il congresso', 'Gli Stati Generali dei Vampiri', 'Il primo congresso italiano dell&rsquo;aglio.<br>Autunno 2027, sede da scegliere.', 'Scopri')}
-      ${boxAglio(LINK_BACIAMI_DOPO, '🌱', "L'anteprima", 'Baciami Dopo', 'L&rsquo;anteprima dell&rsquo;aglio nuovo.<br>Giugno 2027, ogni anno altrove.', 'Scopri')}
-    </div>
-  </div>
-  </div></section>
+  </section>
 
   <section class="py-8 md:py-20 bg-amber-50/30 text-left"><div class="max-w-5xl mx-auto px-4">${martedi ? `
     <div class="bg-white rounded-[3rem] overflow-hidden shadow-xl flex flex-col md:flex-row border border-amber-100">
