@@ -333,6 +333,21 @@ function home(P, nomeCat) {
       <p class="text-white/90 text-sm mb-4 font-serif italic leading-snug">${testo}</p>
       <span class="bg-white ${btnCol} px-5 py-2 rounded-xl font-bold uppercase text-[10px] tracking-widest">${bottone}</span></div></a>`;
 
+  // card piccole della fascia "Il mondo dell'aglio" — più basse delle quattro grandi, così la gerarchia resta
+  const boxAglio = (href, segno, etichetta, titolo, testo, bottone) => `<a href="${href}" target="_blank" rel="noopener" class="group flex flex-col rounded-[2rem] border border-[#c5a059]/25 bg-white/[0.03] p-7 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#c5a059]/70 hover:bg-white/[0.07]">
+      <span class="w-12 h-12 mb-5 rounded-full border border-[#c5a059]/40 flex items-center justify-center text-xl shrink-0 group-hover:border-[#c5a059] group-hover:scale-110 transition-all duration-300">${segno}</span>
+      <span class="block text-[#c5a059] font-bold uppercase tracking-[0.25em] text-[9px] mb-2">${etichetta}</span>
+      <h3 class="text-2xl font-black italic uppercase tracking-tighter text-stone-100 leading-none mb-3">${titolo}</h3>
+      <p class="text-stone-400 text-sm font-serif italic leading-snug mb-6">${testo}</p>
+      <span class="mt-auto self-start text-[10px] font-bold uppercase tracking-widest text-stone-100 border-b border-[#c5a059]/50 pb-1 group-hover:border-[#c5a059] transition-colors">${bottone}</span></a>`;
+
+  // Aglioteca apre il 1 gennaio 2027: dopo quella data la card cambia riga da sola
+  const agliotecaAperta = new Date() >= new Date('2027-01-01T00:00:00');
+
+  // ►► INDIRIZZI DA CONTROLLARE: metti qui le pagine vere, sono usate solo dalla fascia "Il mondo dell'aglio"
+  const LINK_STATI_GENERALI = 'https://statigeneralideivampiri.it/';
+  const LINK_BACIAMI_DOPO = 'https://baciamidopo.it/';
+
   const colonnaHTML = (a, titolo, hov, cta, extraImg = '', vuoto) => a ? `<a href="${u(a.url)}" class="group block">
       <div class="aspect-square rounded-[2.5rem] overflow-hidden shadow-lg mb-6 bg-gray-100">${imgTag(a.copertina, a.altCopertina, `w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 ${extraImg}`)}</div>
       <h3 class="font-bold text-lg uppercase italic group-hover:${hov} transition-colors tracking-tight mb-3">${esc(a.titolo)}</h3>
@@ -350,7 +365,20 @@ function home(P, nomeCat) {
     ${box('https://vampiriitaliani.it/aderisci.html', 'from-violet-600 to-purple-800', '/img/home/il-morso.webp', '', 'Il Morso', 'La rivista dei soci sostenitori<br>di Vampiri Italiani.', 'Tesserati', 'text-violet-700', 'group-hover:-rotate-3')}
     ${box('https://vampiriitaliani.it/', 'from-red-600 to-rose-800', '/img/home/vampiri-italiani.webp', 'rounded-xl', 'Vampiri Italiani', 'La prima associazione italiana<br>di assaggiatori di aglio.', 'Scopri', 'text-red-700', 'group-hover:rotate-3')}
     ${box(u('/ordine/'), 'from-green-600 to-emerald-800', '/img/home/logo-ordine.webp', '', "L'Ordine della Margherita", 'Il club dei votatori<br>di pizza. Entra e giudica.', 'Vota', 'text-emerald-700', 'group-hover:-rotate-3')}
-  </div></div></section>
+  </div>
+
+  <div class="mt-14 pt-12 border-t border-[#c5a059]/20">
+    <div class="text-center mb-10">
+      <span class="block text-[#c5a059] font-bold uppercase tracking-[0.45em] text-[10px] mb-3">Il mondo dell'aglio</span>
+      <p class="text-stone-400 font-serif italic text-base">Tre strade che partono da Vampiri Italiani.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
+      ${boxAglio('https://aglioteca.it/', '🧄', 'Il negozio', 'Aglioteca', agliotecaAperta ? 'Aglio italiano scelto per provenienza,<br>raccontato uno per uno.' : 'Aglio italiano scelto per provenienza.<br>Apre il 1 gennaio 2027.', agliotecaAperta ? 'Entra' : 'Lascia la mail')}
+      ${boxAglio(LINK_STATI_GENERALI, '🧛', 'Il congresso', 'Gli Stati Generali dei Vampiri', 'Il primo congresso italiano dell&rsquo;aglio.<br>Autunno 2027, sede da scegliere.', 'Scopri')}
+      ${boxAglio(LINK_BACIAMI_DOPO, '🌱', "L'anteprima", 'Baciami Dopo', 'L&rsquo;anteprima dell&rsquo;aglio nuovo.<br>Giugno 2027, ogni anno altrove.', 'Scopri')}
+    </div>
+  </div>
+  </div></section>
 
   <section class="py-8 md:py-20 bg-amber-50/30 text-left"><div class="max-w-5xl mx-auto px-4">${martedi ? `
     <div class="bg-white rounded-[3rem] overflow-hidden shadow-xl flex flex-col md:flex-row border border-amber-100">
