@@ -334,12 +334,12 @@ function home(P, nomeCat) {
       <span class="bg-white ${btnCol} px-5 py-2 rounded-xl font-bold uppercase text-[10px] tracking-widest">${bottone}</span></div></a>`;
 
   // card piccole della fascia "Il mondo dell'aglio" — più basse delle quattro grandi, così la gerarchia resta
-  const boxAglio = (href, segno, etichetta, titolo, testo, bottone) => `<a href="${href}" target="_blank" rel="noopener" class="group flex flex-col rounded-[2rem] border border-[#c5a059]/25 bg-white/[0.03] p-7 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#c5a059]/70 hover:bg-white/[0.07]">
-      <span class="w-12 h-12 mb-5 rounded-full border border-[#c5a059]/40 flex items-center justify-center text-xl shrink-0 group-hover:border-[#c5a059] group-hover:scale-110 transition-all duration-300">${segno}</span>
+  const boxAglio = (href, segno, etichetta, titolo, testo, bottone) => `<a href="${href}" target="_blank" rel="noopener" class="group flex flex-col rounded-[2rem] border-2 border-[#c5a059]/40 bg-gradient-to-br from-[#4a3326] to-[#2b1d15] p-7 shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:border-[#c5a059] hover:from-[#5a3f2e] hover:to-[#33231a]">
+      <span class="w-12 h-12 mb-5 rounded-full bg-[#c5a059]/20 border border-[#c5a059]/60 flex items-center justify-center text-xl shrink-0 group-hover:scale-110 transition-transform duration-300">${segno}</span>
       <span class="block text-[#c5a059] font-bold uppercase tracking-[0.25em] text-[9px] mb-2">${etichetta}</span>
-      <h3 class="text-2xl font-black italic uppercase tracking-tighter text-stone-100 leading-none mb-3">${titolo}</h3>
-      <p class="text-stone-400 text-sm font-serif italic leading-snug mb-6">${testo}</p>
-      <span class="mt-auto self-start text-[10px] font-bold uppercase tracking-widest text-stone-100 border-b border-[#c5a059]/50 pb-1 group-hover:border-[#c5a059] transition-colors">${bottone}</span></a>`;
+      <h3 class="text-2xl font-black italic uppercase tracking-tighter text-stone-50 leading-none mb-3">${titolo}</h3>
+      <p class="text-stone-300 text-sm font-serif italic leading-snug mb-6">${testo}</p>
+      <span class="mt-auto self-start bg-[#c5a059] text-[#2b1d15] px-5 py-2 rounded-xl font-bold uppercase text-[10px] tracking-widest group-hover:bg-stone-50 transition-colors">${bottone}</span></a>`;
 
   // Aglioteca apre il 1 gennaio 2027: dopo quella data la card cambia riga da sola
   const agliotecaAperta = new Date() >= new Date('2027-01-01T00:00:00');
