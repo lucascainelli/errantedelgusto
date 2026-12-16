@@ -151,6 +151,8 @@ function pagina({ titolo, descrizione = '', url, corpo, og = '', tipo = 'website
   return `<!DOCTYPE html>
 <html lang="it">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G84925TFPM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-G84925TFPM");</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(titolo)}</title>
