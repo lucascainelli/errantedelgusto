@@ -142,9 +142,10 @@ function header(nomeCat) {
 </div></header>`;
 }
 const FOOTER = () => `<footer class="ft"><div class="ft-in">
-  <div>© ${new Date().getFullYear()} Errante del Gusto &nbsp;·&nbsp; <span style="font-style:italic">Barbaric, London</span></div>
+  <div>© ${new Date().getFullYear()} Errante del Gusto</div>
   <div class="ft-links"><a href="${u('/chi-sono/')}">Chi Sono</a><a href="${u('/leggi-un-numero-della-newsletter/')}">La newsletter</a><a href="${u('/privacy-policy/')}">Privacy</a><a href="https://vampiriitaliani.it" target="_blank" rel="noopener">Vampiri Italiani</a><a href="https://aglioteca.it" target="_blank" rel="noopener">Aglioteca, il negozio dell'aglio</a><a href="https://statigeneralideivampiri.it" target="_blank" rel="noopener">Stati Generali dei Vampiri</a><a href="https://baciamidopo.it" target="_blank" rel="noopener">Baciami Dopo</a></div>
-</div></footer>`;
+</div><div class="barbaric" style="text-align:center;padding:14px 0 0;line-height:1;width:100%;flex-basis:100%;grid-column:1/-1"><svg viewBox="0 0 756 120" width="132" height="21" fill="currentColor" role="img" aria-label="Created by Barbaric" style="display:inline-block;max-width:100%;vertical-align:middle"><use href="${u('/assets/barbaric.svg')}#f"/></svg></div>
+</footer>`;
 
 function pagina({ titolo, descrizione = '', url, corpo, og = '', tipo = 'website', extraHead = '', nomeCat, bodyClass = '', noindex = false }) {
   const ogImg = og ? (og.startsWith('http') ? og : SITO + og) : '';
