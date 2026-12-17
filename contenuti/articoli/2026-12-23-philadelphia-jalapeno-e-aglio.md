@@ -1,13 +1,12 @@
 ---
 titolo: "Philadelphia al jalapeño: perché non chiamarlo peperoncino?"
-data: 2026-12-17T05:00:00
+data: 2026-12-23T05:00:00
 categorie: ["Cronache dell'Aglio"]
 tag: ["aglio", "philadelphia", "jalapeño", "formaggi spalmabili", "marketing", "grande distribuzione", "supermercato"]
 sommario: "In Italia il Philadelphia porta il jalapeño ma non l'aglio, che all'estero vende in mezzo mondo. Un nome scelto bene, e un ingrediente lasciato a casa."
 copertina: "/img/2026/12/philadelphia-fantasie-jalapeno.webp"
 alt_copertina: "Una vaschetta di Philadelphia Fantasie Jalapeño, «leggermente piccante», su un tavolo bianco"
 slug: "philadelphia-jalapeno-e-aglio"
-bozza: true
 ---
 
 L'ho presa al supermercato quasi per curiosità: Philadelphia Fantasie **Jalapeño**, "leggermente piccante". Una vaschetta rossa e gialla, con i triangolini colorati da festa messicana.
