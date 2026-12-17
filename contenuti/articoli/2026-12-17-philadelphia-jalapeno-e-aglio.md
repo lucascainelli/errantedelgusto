@@ -18,6 +18,8 @@ E mi è venuta una domanda. Perché jalapeño? Avrebbero potuto scrivere "al pep
 
 La mia ipotesi è che sia una scelta commerciale, prima che di gusto. Il jalapeño è probabilmente il peperoncino più conosciuto al mondo per nome: quello dei nachos, dei panini americani, della cucina tex-mex che ormai si trova in ogni centro commerciale. "Peperoncino" è un ingrediente. "Jalapeño" è un viaggio, un'immagine, un'insegna. Sulla vaschetta funziona come un marchio dentro il marchio.
 
+Lo so anche per esperienza. A Coney Island, dove l'hot dog è di casa da più di un secolo, di panini con il jalapeño ne ho mangiati due. Il classico di Nathan's si serve con crauti e cipolle, ma il jalapeño lì è di casa, a portata di mano di chiunque voglia un morso più acceso. È il peperoncino che un turista riconosce senza bisogno di traduzione.
+
 Un indizio a favore: lo stesso nome viaggia ovunque. Negli Stati Uniti è Spicy Jalapeño, nel Regno Unito Mexican Style Spicy Jalapeño, in Germania, Austria, Francia e Svizzera semplicemente Jalapeño.
 
 Dentro, nella versione venduta in Germania e dintorni, c'è jalapeño al 5,5% e peperoni verdi al 5%. Il peperone verde fa quasi metà del lavoro, ma sul coperchio c'è un nome solo.
