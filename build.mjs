@@ -174,7 +174,7 @@ ${header(nomeCat)}
 ${corpo}
 ${FOOTER()}
 <script>(function(){try{var q=new URLSearchParams(location.search).get('wab');if(q==='1')localStorage.setItem('wab','1');if(q==='0')localStorage.removeItem('wab');if(localStorage.getItem('wab')&&/Android/i.test(navigator.userAgent))document.querySelectorAll('.edg-share__btn--wa').forEach(function(a){a.href='intent://send/'+new URL(a.href).search+'#Intent;scheme=whatsapp;package=com.whatsapp.w4b;end';a.removeAttribute('target')})}catch(e){}})()</script>
-<script async src="https://luca-scainelli.it/lancio.js"></script>
+<script async src="https://luca-scainelli.it/lancio.js?v=1"></script>
 </body>
 </html>
 `;
