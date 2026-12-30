@@ -6,6 +6,7 @@ tag: ["barbera", "Colli Tortonesi", "implicito", "timorasso", "vigneti massa", "
 rubrica: "Nettare di Vite"
 voto: 40
 produttore: "Vigneti Massa"
+negozio: "Acquistato sul web"
 sommario: "Implicito di Vigneti Massa: un litro di Barbera quotidiana, genuina, di chi ha resuscitato il Timorasso. Il Vino del Giovedì di oggi"
 copertina: "/img/2026/08/implicito-vigneti-massa.webp"
 slug: "implicito-vigneti-massa"

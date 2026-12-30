@@ -7,6 +7,7 @@ rubrica: "Tesori della Terra"
 voto: 40
 produttore: "Entremont, stagionato da LFO Lauras (Roquefort, Francia)"
 negozio: "Dpiù Sovere Bergamo"
+data_assaggio: 2026-12-30
 sommario: "Roquefort DOP Entremont Sélection: latte crudo di pecora, sale, caglio e fermenti. Sapore animale, persistente. Voto 40/60"
 copertina: "/img/2026/12/roquefort-entremont-selection.webp"
 alt_copertina: "Confezione da 100 grammi di Roquefort DOP Entremont Sélection su una tovaglia bianca"

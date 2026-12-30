@@ -6,6 +6,7 @@ tag: ["birra artigianale", "birra da supermercato", "birra mastino", "bussolengo
 rubrica: "Sete"
 voto: 30
 produttore: "Birra Mastino"
+negozio: "Iper di Seriate Bergamo"
 sommario: "IPA di Birra Mastino da 75 cl a 3,80 euro. Naso luppolato e amaro, beva fresca e dissetante, ma schiuma scarsa e sorso che si chiude presto"
 copertina: "/img/2026/08/cotta-tricolore-ipa-mastino-bottiglia-fronte-scaled.webp"
 slug: "cotta-tricolore-ipa-mastino-assaggio"
