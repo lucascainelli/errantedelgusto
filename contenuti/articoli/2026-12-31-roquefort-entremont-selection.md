@@ -2,10 +2,11 @@
 titolo: "Roquefort Entremont, il formaggio da mettere in valigia"
 data: 2026-12-31T05:00:00
 categorie: ["Tesori della Terra"]
-tag: ["entremont", "formaggio", "francia", "latte crudo", "latte di pecora", "luciano pavarotti", "roquefort"]
+tag: ["dpiù", "entremont", "formaggio", "francia", "latte crudo", "latte di pecora", "luciano pavarotti", "roquefort"]
 rubrica: "Tesori della Terra"
 voto: 40
 produttore: "Entremont, stagionato da LFO Lauras (Roquefort, Francia)"
+negozio: "Dpiù Sovere Bergamo"
 sommario: "Roquefort DOP Entremont Sélection: latte crudo di pecora, sale, caglio e fermenti. Sapore animale, persistente. Voto 40/60"
 copertina: "/img/2026/12/roquefort-entremont-selection.webp"
 alt_copertina: "Confezione da 100 grammi di Roquefort DOP Entremont Sélection su una tovaglia bianca"
