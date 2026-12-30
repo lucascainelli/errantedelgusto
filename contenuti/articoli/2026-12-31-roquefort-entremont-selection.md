@@ -6,7 +6,7 @@ tag: ["entremont", "formaggio", "francia", "latte crudo", "latte di pecora", "lu
 rubrica: "Tesori della Terra"
 voto: 40
 produttore: "Entremont, stagionato da LFO Lauras (Roquefort, Francia)"
-sommario: "Roquefort DOP Entremont Sélection: latte crudo di pecora, sale, caglio e fermenti. Il formaggio che si dice piacesse a Pavarotti, in versione supermercato. Voto 40/60"
+sommario: "Roquefort DOP Entremont Sélection: latte crudo di pecora, sale, caglio e fermenti. Sapore animale, persistente. Voto 40/60"
 copertina: "/img/2026/12/roquefort-entremont-selection.webp"
 alt_copertina: "Confezione da 100 grammi di Roquefort DOP Entremont Sélection su una tovaglia bianca"
 slug: "roquefort-entremont-selection"
@@ -23,6 +23,8 @@ Il resto lo fanno la muffa e la montagna. Il *Penicillium roqueforti* disegna le
 Sul fronte c'è Entremont, che sta ad Annecy. Per sapere chi lo ha stagionato bisogna girare la confezione: LFO Lauras, a Roquefort. Il nome grande vende, quello piccolo lavora.
 
 La confezione lo definisce "deciso e avvolgente". I numeri spiegano perché: 31 grammi di grassi su 100 per avvolgere, 3,2 di sale per decidere.
+
+In bocca il sapore è animale, persistente. La pecora c'è, e non ha fretta di andarsene.
 
 **40/60.** Una volta aperto va coperto e finito entro cinque giorni. Con cento grammi, il problema non si pone.
 
