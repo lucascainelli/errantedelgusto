@@ -2,10 +2,11 @@
 titolo: "Pera Williams e cognac, l'intruglio che si può fare"
 data: 2026-12-29T05:00:00
 categorie: ["Spiriti e Alchimie"]
-tag: ["cognac", "digestivo", "francia", "françois peyrot", "grande champagne", "liquore", "pera williams"]
+tag: ["cognac", "digestivo", "francia", "françois peyrot", "grande champagne", "iper seriate", "liquore", "pera williams"]
 rubrica: "Spiriti e Alchimie"
 voto: 40
 produttore: "François Peyrot"
+negozio: "Iper di Seriate Bergamo"
 data_assaggio: 2026-12-17
 sommario: "Liquore di pera Williams e cognac Grande Champagne di François Peyrot: la pera invade naso e palato, il cognac fa da contraltare. Voto 40/60"
 copertina: "/img/2026/12/liquore-pera-williams-cognac-francois-peyrot.webp"
