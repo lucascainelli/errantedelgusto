@@ -12,7 +12,7 @@ alt_copertina: "Confezione da 100 grammi di Roquefort DOP Entremont Sélection s
 slug: "roquefort-entremont-selection"
 ---
 
-Si racconta che Luciano Pavarotti girasse il mondo con non meno di cinquanta valigie colme di cibo. E che il Roquefort fosse uno dei suoi formaggi preferiti. Chi divideva con lui il viaggio, almeno, non aveva dubbi su quale fosse la valigia.
+Luciano Pavarotti girava il mondo con cinquanta o sessanta valigie colme di cibo. A volte non ci stavano nemmeno sul suo aereo privato. Lo scrive chi gli ha fatto da maggiordomo, Edwin Tinoco, nel libro *Pavarotti ed io*. Il Roquefort, si racconta, era uno dei suoi formaggi preferiti. Chi divideva con lui il viaggio, almeno, non aveva dubbi su quale fosse la valigia.
 
 Per noi che viaggiamo leggeri, durante le feste c'è la versione per le catene di supermercato: Entremont Sélection, vaschetta da 100 grammi.
 
