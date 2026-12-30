@@ -7,6 +7,7 @@ rubrica: "Essenza di Grano"
 voto: 50
 produttore: "Osteria all'Inferno dal 1905"
 negozio: "Osteria all'Inferno dal 1905"
+data_assaggio: 2018-04-26
 sommario: "Pasta al pomodoro e acciughe fresche all'Osteria All'Inferno, La Spezia. 26 aprile 2018: sapore di mare in cantina storica dal 1905."
 copertina: "/img/2026/03/26-04-2018-osteria-allinferno-la-spezia.webp"
 slug: "spaghetti-acciughe-osteria-inferno-la-spezia"

@@ -3,9 +3,11 @@ titolo: "Aldina, Modena: la luce riflessa che non illumina più"
 data: 2026-03-17T06:00:00
 categorie: ["A Tavola"]
 tag: ["centro storico modena", "cucina emiliana", "filetto maialino", "lasagne verdi", "martedi", "modena", "trattoria aldina"]
+rubrica: "A Tavola"
 voto: 20
 produttore: "Trattoria Aldina"
 negozio: "Trattoria Aldina Modena"
+data_assaggio: 2026-03-10
 sommario: "Lasagne senza personalità, maialino cotto a parte dal condimento: Aldina a Modena sopravvive sulla reputazione del passato. Una recensione senza sconti."
 copertina: "/img/2026/03/aldina-modena-maialino-fondo-bruno-scaled.webp"
 slug: "aldina-modena-recensione-trattoria"

@@ -7,6 +7,7 @@ rubrica: "Retrogusto"
 voto: 60
 produttore: "Azienda Agricola Pisani Dossi"
 negozio: "Azienda Agricola Pisani Dossi"
+data_assaggio: 2022-04-03
 sommario: "Caviale Dossi senza conservanti, da consumare subito, sull'uovo dal cuore morbido. Dopo il tartufo bianco, per me c'è lui"
 copertina: "/img/2026/10/caviale-dossi-uovo-cuore-morbido-scaled.webp"
 slug: "caviale-dossi-uovo-cuore-morbido"

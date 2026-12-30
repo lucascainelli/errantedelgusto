@@ -7,6 +7,7 @@ rubrica: "Piccoli Morsi"
 voto: 20
 produttore: "Pringles"
 negozio: "Italmark Sovere"
+data_assaggio: 2025-12-29
 sommario: "Un’analisi schietta delle Pringles: le patatine non patatine. Una coccola da divano che vive dell'illusione geometrica del gusto, tra mente e palato."
 copertina: "/img/2026/02/pringles-scaled.webp"
 slug: "pringles-illusione-geometrica-gusto-snack"

@@ -5,6 +5,8 @@ categorie: ["Tesori della Terra"]
 tag: ["lenticchie-rosse", "manhattan", "new-york", "pasta", "trader-joes"]
 rubrica: "Tesori della Terra"
 voto: 20
+produttore: "Trader Joe's (produttore non dichiarato)"
+negozio: "Trader Joe's, Manhattan"
 sommario: "Prodotta in Italia, venduta a Manhattan. Con il gorgonzola non si amalgama — pasta di plastica, idrorepellente. Il nome Italia sfruttato senza rispondere del risultato. Voto 20"
 copertina: "/img/2026/08/trader-joes-red-lentil-sedanini-manhattan-20-scaled.webp"
 slug: "trader-joes-red-lentil-sedanini-manhattan"

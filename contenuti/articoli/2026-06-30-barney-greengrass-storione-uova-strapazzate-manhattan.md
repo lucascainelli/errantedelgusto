@@ -3,7 +3,10 @@ titolo: "Barney Greengrass — dove gli orientali vengono a mangiare il salmone"
 data: 2026-06-30T06:00:00
 categorie: ["A Tavola", "Errante a New York"]
 tag: ["barney greengrass", "cucina ebraica", "manhattan", "martedi", "new york", "salmone", "storione", "uova strapazzate"]
+rubrica: "A Tavola"
 voto: 60
+produttore: "Barney Greengrass"
+negozio: "Barney Greengrass, Manhattan"
 sommario: "Barney Greengrass, The Sturgeon King, Manhattan dal 1908. Salmone e storione affumicato con uova strapazzate — lo storione e le uova hanno lo stesso sapore. Tre voti da 60"
 copertina: "/img/2026/05/barney-greengrass-storione-salmone-manhattan.webp"
 slug: "barney-greengrass-storione-uova-strapazzate-manhattan"

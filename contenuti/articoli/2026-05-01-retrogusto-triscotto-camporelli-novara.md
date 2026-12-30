@@ -7,6 +7,7 @@ rubrica: "Essenza di Grano"
 voto: 60
 produttore: "Camporelli, Novara"
 negozio: "Camporelli, Novara"
+data_assaggio: 2023-04-23
 sommario: "A Novara dal 1852, i biscotti Camporelli profumano ancora di forno artigianale. Il triscotto, cotto tre volte, è una scoperta che vale una deviazione — spalmato di gorgonzola, ancora di più."
 copertina: "/img/2026/04/triscotto-biscotto.webp"
 slug: "retrogusto-triscotto-camporelli-novara"

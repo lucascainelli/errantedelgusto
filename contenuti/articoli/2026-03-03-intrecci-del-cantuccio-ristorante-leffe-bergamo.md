@@ -7,6 +7,7 @@ rubrica: "Tesori della Terra"
 voto: 30
 produttore: "Al Cantuccio"
 negozio: "Al Cantuccio Leffe Bergamo"
+data_assaggio: 2026-02-04
 sommario: "Un viaggio tra i sapori genuini a Leffe: Gli Intrecci del Cantuccio. Dalle melanzane dorate alla torta salata artigianale, la semplicità che punta all'eccellenza."
 copertina: "/img/2026/02/ristorante-al-cantuccio-leffe-4-scaled.webp"
 slug: "intrecci-del-cantuccio-ristorante-leffe-bergamo"

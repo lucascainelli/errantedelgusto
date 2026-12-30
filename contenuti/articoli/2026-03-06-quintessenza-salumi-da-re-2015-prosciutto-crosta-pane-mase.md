@@ -7,6 +7,7 @@ rubrica: "Retrogusto"
 voto: 60
 produttore: "MASE'"
 negozio: "Salumi Da Rè 2015 Antica Corte Pallavicina - Polesine Parmense"
+data_assaggio: 2015-04-18
 sommario: "Rivivi l'estasi di Salumi da Re 2015 all'Antica Corte Pallavicina. Scopri il leggendario Prosciutto Cotto con osso in crosta di pane di Masè: la quintessenza dell'artigianalità italiana tra memoria e gusto."
 copertina: "/img/2026/03/salumi-da-re-2015-polesine-parmense-1.webp"
 slug: "quintessenza-salumi-da-re-2015-prosciutto-crosta-pane-mase"

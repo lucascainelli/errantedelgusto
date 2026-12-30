@@ -7,6 +7,7 @@ rubrica: "Retrogusto"
 voto: 50
 produttore: "Buffet da Pepi"
 negozio: "Buffet da Pepi Trieste"
+data_assaggio: 2015-11-05
 sommario: "Nel mio archivio del gusto, il venerdì è dedicato al retrogusto: un salto nel tempo a Trieste, 5 novembre 2015, da Pepi. Carne cotta protagonista assoluta, sapori decisi e atmosfera d’altri tempi. Uno spettacolo di gusto e simpatia, con voto 50 e un sorriso ironico che sa di tradizione e autenticità"
 copertina: "/img/2026/03/buffet-da-pepi-1.webp"
 slug: "quintessenza-retrogusto-trieste-pepi-carne"

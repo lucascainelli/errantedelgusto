@@ -5,6 +5,8 @@ categorie: ["Tesori della Terra"]
 tag: ["agriturismo", "alta valle seriana", "bergamo", "formaggi", "onore", "polenta", "salumi", "valle seriana"]
 rubrica: "Tesori della Terra"
 voto: 60
+produttore: "Malga Bassa"
+negozio: "Malga Bassa, Onore Bergamo"
 sommario: "Malga Bassa di Onore: un ambiente ricreato con talento raro, salumi, formaggi e polenta sul fuoco di legna. Genuinità senza retorica. Voto 60"
 copertina: "/img/2026/05/malga-bassa-onore-tagliere-salumi-formaggi-polenta.webp"
 slug: "malga-bassa-onore-mario-mondo-mille-anni-fa"

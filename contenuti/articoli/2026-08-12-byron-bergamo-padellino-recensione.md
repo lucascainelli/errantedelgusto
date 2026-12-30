@@ -5,6 +5,9 @@ categorie: ["Essenza di Grano", "Pizza in Pagella"]
 tag: ["bergamo", "byron", "doppia cottura", "guanciale", "ordine della margherita", "pizza al padellino", "pizza fritta", "quinoa", "recensione pizzeria", "senza glutine"]
 rubrica: "Essenza di Grano"
 voto: 20
+produttore: "Byron"
+negozio: "Byron, Via Palma il Vecchio 33, Bergamo"
+data_assaggio: 2026-06-11
 sommario: "Il padellino Fumoso del Byron di Bergamo: doppia cottura mal governata, guanciale molle e una dolcezza da fritto stanco. Cinquanta euri con il vino."
 copertina: "/img/2026/08/byron-bergamo-padellino-fumoso-scaled.webp"
 slug: "byron-bergamo-padellino-recensione"

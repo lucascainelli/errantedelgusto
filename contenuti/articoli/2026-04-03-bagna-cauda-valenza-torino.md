@@ -7,6 +7,7 @@ rubrica: "Retrogusto"
 voto: 50
 produttore: "Trattoria Valenza"
 negozio: "Trattoria Valenza Torino"
+data_assaggio: 2018-11-21
 sommario: "Retrogusto alla Trattoria Valenza di Torino: bagna cauda, bagnet vert, peperoni acciughe. Cucina piemontese autentica. Voto 50/60"
 copertina: "/img/2026/03/21-11-18-trattoria-valenza-torino-scaled.webp"
 slug: "bagna-cauda-valenza-torino"

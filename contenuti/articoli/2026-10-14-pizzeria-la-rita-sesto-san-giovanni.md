@@ -7,6 +7,7 @@ rubrica: "Essenza di Grano"
 voto: 40
 produttore: "La Rita, Via Dante Alighieri 83, Sesto San Giovanni"
 negozio: "La Rita"
+data_assaggio: 2026-10-03
 sommario: "Pizzeria La Rita, Sesto San Giovanni: margherita ben fatta, pomodoro vivo, fior di latte e cottura quasi perfetta. Una pizza leggera"
 copertina: "/img/2026/10/26-10-14-edg-pizza-in-pagella-la-rita-sesto-san-giovanni-scaled-e1791297099415.webp"
 slug: "pizzeria-la-rita-sesto-san-giovanni"

@@ -5,6 +5,8 @@ categorie: ["Essenza di Grano", "Pizza in Pagella"]
 tag: ["margherita", "milano", "ordine della margherita", "pizza napoletana", "pizzeria"]
 rubrica: "Essenza di Grano"
 voto: 30
+produttore: "Lionello"
+negozio: "Lionello, Via Friuli 46, Milano"
 sommario: "Bellissima da fotografare, deludente da mangiare. La margherita di Lionello a Milano tra impasto crudo, ingredienti anonimi e 18 euri di conto"
 copertina: "/img/2026/08/lionello-milano-margherita-via-friuli-scaled.webp"
 slug: "lionello-milano-pizza-recensione"

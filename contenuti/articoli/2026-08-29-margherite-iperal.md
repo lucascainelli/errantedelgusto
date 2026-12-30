@@ -5,6 +5,8 @@ categorie: ["Alchimie Dolci e Aromi"]
 tag: ["assaggio", "bergamo", "biscotti", "iperal", "pastafrolla", "treviolo"]
 rubrica: "Alchimie Dolci e Aromi"
 voto: 30
+produttore: "Iperal"
+negozio: "Iperal Treviolo Bergamo"
 sommario: "Le Margherite Iperal da 200 g: frolla friabile e saporita, farcitura che cambia colore ma non sapore. Il mio assaggio e il voto"
 copertina: "/img/2026/08/margherite-iperal-confezione-200g-scaled.webp"
 slug: "margherite-iperal"

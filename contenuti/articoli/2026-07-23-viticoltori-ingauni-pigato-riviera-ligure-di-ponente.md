@@ -5,6 +5,8 @@ categorie: ["Nettare di Vite", "Vino del Giovedì"]
 tag: ["bianchi", "liguria", "pigato", "riviera ligure di ponente", "vinitaly 2026", "vino del giovedì", "viticoltori ingauni"]
 rubrica: "Nettare di Vite"
 voto: 40
+produttore: "Viticoltori Ingauni"
+negozio: "Vinitaly 2026, Verona"
 sommario: "I Viticoltori Ingauni sono la cooperativa ligure che non delude. Pigato in legno e acacia, mineralità calcarea, bocca equilibrata. Riviera Ligure di Ponente DOC, punteggio 40+"
 copertina: "/img/2026/05/viticoltori-ingauni-pigato-riviera-ligure-di-ponente-scaled.webp"
 slug: "viticoltori-ingauni-pigato-riviera-ligure-di-ponente"

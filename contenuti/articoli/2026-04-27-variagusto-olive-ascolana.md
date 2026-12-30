@@ -7,6 +7,7 @@ rubrica: "Piccoli Morsi"
 voto: 20
 produttore: "VariaGusto"
 negozio: "Eurospin Costa Volpino Bergamo"
+data_assaggio: 2026-02-09
 sommario: "VariaGusto Olive all'Ascolana Party, surgelate. Panatura grossa, sapore di umami artificioso. L'originale non si imita con questi risultati. Voto 20/60."
 copertina: "/img/2026/03/variagusto-olive-ascolana-surgelate-eurospin-scaled.webp"
 slug: "variagusto-olive-ascolana"

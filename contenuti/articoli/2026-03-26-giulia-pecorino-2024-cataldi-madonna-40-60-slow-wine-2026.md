@@ -7,6 +7,7 @@ rubrica: "Nettare di Vite"
 voto: 40
 produttore: "Luigi Cataldi Madonna Ofena Abruzzo"
 negozio: "Guida Slow Wine 2026 Superstudio Maxi"
+data_assaggio: 2025-10-18
 sommario: "Assaggio Pecorino Giulia 2024 Cataldi Madonna alla Slow Wine 2026: mio voto 40/60. Bianco abruzzese fresco, agrumato e succoso per aperitivi e crudi. Quintessenza del giovedì con vino da Ofena."
 copertina: "/img/2026/03/giulia-pecorino-cataldi-madonna-2024-slow-wine-2026-assaggio-1-jpg-1-scaled.webp"
 slug: "giulia-pecorino-2024-cataldi-madonna-40-60-slow-wine-2026"

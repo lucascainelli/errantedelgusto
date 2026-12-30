@@ -7,6 +7,7 @@ rubrica: "Retrogusto"
 voto: 40
 produttore: "I Sapori di Terra e Mare, Bergamo"
 negozio: "I Sapori di Terra e Mare, Bergamo"
+data_assaggio: 2019-11-03
 sommario: "Vellutata di zucca con uova fritte e crema bianca ai Sapori di Terra e Mare di Bergamo. Il retrogusto di una cena del 2019"
 copertina: "/img/2026/10/vellutata-di-zucca-uova-fritte-sapori-di-terra-e-mare-bergamo-scaled.webp"
 slug: "vellutata-di-zucca-uova-fritte-sapori-di-terra-e-mare-bergamo"

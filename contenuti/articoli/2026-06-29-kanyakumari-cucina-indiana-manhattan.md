@@ -3,6 +3,7 @@ titolo: "Kanyakumari — quando il piccante cancella ogni traccia"
 data: 2026-06-29T06:00:00
 categorie: ["A Tavola", "Errante a New York"]
 tag: ["cucina indiana", "gamberi", "kanyakumari", "manhattan", "new york", "piccante", "pollo"]
+rubrica: "A Tavola"
 voto: 30
 produttore: "Kanyakumari"
 negozio: "Kanyakumari, Manhattan"

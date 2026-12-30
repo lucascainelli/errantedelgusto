@@ -7,6 +7,7 @@ rubrica: "Tesori della Terra"
 voto: 50
 produttore: "Rosso Gargano"
 negozio: "Iper di Seriate"
+data_assaggio: 2025-12-01
 sommario: "Passata di Puglia Rosso Gargano, coltivato da noi. Profumo intenso, consistenza densa, anima pugliese. Provata sui paccheri: eccellenza. Tesori della Terra — voto non indicato."
 copertina: "/img/2026/01/passata-pomodoro-rosso-gargano-puglia-1.webp"
 slug: "passata-pomodoro-rosso-gargano-puglia"

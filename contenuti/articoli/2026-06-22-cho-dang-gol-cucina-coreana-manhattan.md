@@ -3,6 +3,7 @@ titolo: "Cho Dang Gol — cucina coreana a Manhattan"
 data: 2026-06-22T06:00:00
 categorie: ["Errante a New York", "Nel Piatto"]
 tag: ["bibimbap", "cho dang gol", "cucina coreana", "manhattan", "new york", "trippa"]
+rubrica: "Errante a New York"
 voto: 60
 produttore: "Cho Dang Gol"
 negozio: "Cho Dang Gol, Manhattan"

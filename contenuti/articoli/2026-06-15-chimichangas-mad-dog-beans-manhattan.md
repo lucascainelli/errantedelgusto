@@ -3,6 +3,7 @@ titolo: "Mad Dog & Beans — chimichangas, Manhattan"
 data: 2026-06-15T06:00:00
 categorie: ["Errante a New York", "Nel Piatto"]
 tag: ["chimichangas", "mad dog & beans", "manhattan", "messicano", "new york"]
+rubrica: "Errante a New York"
 voto: 50
 produttore: "Mad Dog & Beans Mexican Cantina"
 negozio: "Mad Dog & Beans, Manhattan"

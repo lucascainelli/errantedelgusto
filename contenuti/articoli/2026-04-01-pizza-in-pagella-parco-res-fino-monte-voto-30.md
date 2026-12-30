@@ -7,6 +7,7 @@ rubrica: "Essenza di Grano"
 voto: 30
 produttore: "Parco Res"
 negozio: "Parco Res Fino del Monte Bergamo"
+data_assaggio: 2026-01-02
 maps: "https://www.google.com/maps?vet=10CAAQoqAOahcKEwiQo6na1Z-TAxUAAAAAHQAAAAAQDA..i&client=firefox-b-d&pvq=Cg0vZy8xMXZ6Nm5mZnh0Ig8KCXBhcmNvIHJlcxACGAM&lqi=CglwYXJjbyByZXNIme-a6vi6gIAIWhMQABABGAAYASIJcGFyY28gcmVzkgEKcmVzdGF1cmFudA&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=it&sa=X&geocode=KfkRJvlc3YNHMWnF2vgEMxos&daddr=Via+R%C3%A8s,+24020+Fino+del+Monte+BG"
 sommario: "Assaggio pizza Parco Res (Fino del Monte): cornicione croccante, prosciutto e pomodoro mutevoli. Voto 30/60, leggera ma da migliorare. Rubrica settimanale Errante del Gusto."
 copertina: "/img/2026/03/pizza-in-pagella-parco-res-2-gennaio-2026-scaled.webp"

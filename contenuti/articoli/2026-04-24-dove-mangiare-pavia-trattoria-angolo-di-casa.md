@@ -7,6 +7,7 @@ rubrica: "Retrogusto"
 voto: 30
 produttore: "Trattoria Angolo di Casa"
 negozio: "Trattoria Angolo di Casa"
+data_assaggio: 2020-11-03
 sommario: "Recensione onesta della Trattoria Angolo di Casa a Pavia. Un assaggio ponderato tra l'eccellenza del Salame di Varzi e la nota dolente del risotto."
 copertina: "/img/2026/03/dove-mangiare-pavia-trattoria-angolo-di-casa-salame-jpg-scaled.webp"
 slug: "dove-mangiare-pavia-trattoria-angolo-di-casa"

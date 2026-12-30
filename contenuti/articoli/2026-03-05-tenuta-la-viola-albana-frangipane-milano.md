@@ -7,6 +7,7 @@ rubrica: "Nettare di Vite"
 voto: 40
 produttore: "Tenuta La Viola"
 negozio: "Guida Slow Wine 2026 - Superstudio Maxi (Milano)"
+data_assaggio: 2025-10-18
 sommario: "assaggio dell'albana frangipane di tenuta la viola alla presentazione della guida slow wine 2026 a milano. un bianco romagnolo di grande carattere."
 copertina: "/img/2026/03/albana-frangipane-1-scaled.webp"
 slug: "tenuta-la-viola-albana-frangipane-milano"

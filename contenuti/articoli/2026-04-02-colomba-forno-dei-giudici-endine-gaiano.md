@@ -7,6 +7,7 @@ rubrica: "Piccoli Morsi"
 voto: 30
 produttore: "Forno dei Giudici"
 negozio: "Forno dei Giudici Endine Gaiano"
+data_assaggio: 2026-03-31
 sommario: "Assaggio della colomba pasquale del Forno dei Giudici di Endine Gaiano. Profumo promettente, impasto ordinario: la scelta del lievito fa la differenza."
 copertina: "/img/2026/04/colomba-forno-dei-giudici-endine-gaiano-scaled.webp"
 slug: "colomba-forno-dei-giudici-endine-gaiano"

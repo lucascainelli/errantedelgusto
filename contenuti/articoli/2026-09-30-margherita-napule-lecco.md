@@ -5,6 +5,8 @@ categorie: ["Essenza di Grano", "Pizza in Pagella"]
 tag: ["forno a legna", "lecco", "margherita", "napule", "pizza napoletana"]
 rubrica: "Essenza di Grano"
 voto: 30
+produttore: "Napule"
+negozio: "Napule Lecco"
 sommario: "La Margherita di Napule a Lecco: cottura disomogenea nel forno a legna, mozzarella che si stacca, prodotti nella media. Prezzo onesto. Voto 30"
 copertina: "/img/2026/09/margherita-napule-lecco-pizza-intera-scaled.webp"
 slug: "margherita-napule-lecco"

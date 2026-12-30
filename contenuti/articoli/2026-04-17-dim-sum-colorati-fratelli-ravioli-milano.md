@@ -7,6 +7,7 @@ rubrica: "Essenza di Grano"
 voto: 40
 produttore: "Fratelli Ravioli"
 negozio: "Fratelli Ravioli Milano"
+data_assaggio: 2022-06-20
 sommario: "Ravioli effimeri e sensoriali ai Fratelli Ravioli, Milano. 20 giugno 2022: delicatezza asiatica in cestini colorati, Via Casale 3 Porta Genova."
 copertina: "/img/2026/03/20-06-2022-fratelli-ravioli-milano-scaled.webp"
 slug: "dim-sum-colorati-fratelli-ravioli-milano"

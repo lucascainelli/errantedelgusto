@@ -7,6 +7,7 @@ rubrica: "Alchimie Dolci e Aromi"
 voto: 20
 produttore: "Vergani"
 negozio: "Iper di Seriate"
+data_assaggio: 2026-03-03
 sommario: "Assaggio del 3 marzo 2026. La colomba Vergani per Il Viaggiator Goloso: un packaging da 10 e una qualità da 20 (non pervenuta)."
 copertina: "/img/2026/03/colomba-iper-seriate-scaled.webp"
 slug: "colomba-viaggiator-goloso-vergani-iper-seriate"

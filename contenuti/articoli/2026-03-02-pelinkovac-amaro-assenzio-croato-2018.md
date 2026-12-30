@@ -7,6 +7,7 @@ rubrica: "Spiriti e Alchimie"
 voto: 60
 produttore: "Babel"
 negozio: "Buffet da Pepi"
+data_assaggio: 2018-02-09
 sommario: "Recupero dall'Archivio questo assaggio del 2018: il Pelinkovac, l'amaro croato all'assenzio. Scopri il mio giudizio e il voto nella scala 20-60."
 copertina: "/img/2026/03/pelinkovac-scaled.webp"
 slug: "pelinkovac-amaro-assenzio-croato-2018"

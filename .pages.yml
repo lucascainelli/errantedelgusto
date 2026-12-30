@@ -18,7 +18,7 @@ content:
     fields:
       - { name: titolo, label: Titolo, type: string, required: true }
       - { name: data, label: Data (futura = programmato), type: date, required: true }
-      - { name: rubrica, label: Rubrica (solo per gli assaggi), type: select, options: { values: ["Pizza in Pagella", "Vino del Giovedì", "Retrogusto", "Nettare di Vite", "Essenza di Grano", "Piccoli Morsi", "Tesori della Terra", "Spiriti e Alchimie", "Alchimie Dolci e Aromi", "Sete"] } }
+      - { name: rubrica, label: Rubrica (solo per gli assaggi), type: select, options: { values: ["Pizza in Pagella", "Vino del Giovedì", "Retrogusto", "Nettare di Vite", "Essenza di Grano", "Piccoli Morsi", "Tesori della Terra", "Spiriti e Alchimie", "Alchimie Dolci e Aromi", "Sete", "A Tavola", "Errante a New York"] } }
       - { name: voto, label: Voto (solo per gli assaggi), type: select, options: { values: [20, 30, 40, 50, 60] } }
       - { name: produttore, label: Produttore, type: string }
       - { name: negozio, label: Negozio / locale, type: string }

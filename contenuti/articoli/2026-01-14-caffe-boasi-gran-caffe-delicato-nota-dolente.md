@@ -7,6 +7,7 @@ rubrica: "Alchimie Dolci e Aromi"
 voto: 20
 produttore: "Caffè Boasi"
 negozio: "DPiù Endine Gaiano"
+data_assaggio: 2025-12-31
 sommario: "Un'esperienza deludente con il Caffè Boasi Gran Caffè Delicato. Un prodotto che si ferma al Confine della Nota Dolente (20/60) a causa di un difetto di conservazione."
 copertina: "/img/2026/02/dpiu-scaled.webp"
 slug: "caffe-boasi-gran-caffe-delicato-nota-dolente"

@@ -3,6 +3,7 @@ titolo: "Moi Mademoiselle — mini beignets fragola e guava, Whole Foods Bryant 
 data: 2026-06-13T06:00:00
 categorie: ["Errante a New York"]
 tag: ["beignets", "bryant park", "fragola", "guava", "mademoiselle desserts", "new york", "whole foods"]
+rubrica: "Errante a New York"
 voto: 30
 produttore: "Moi by Mademoiselle Desserts"
 negozio: "Whole Foods Bryant Park, Manhattan"

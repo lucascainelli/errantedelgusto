@@ -5,6 +5,8 @@ categorie: ["Nettare di Vite", "Vino del Giovedì"]
 tag: ["bianchi", "bruna", "liguria", "pigato", "riviera ligure di ponente", "vinitaly 2026", "vino del giovedì"]
 rubrica: "Nettare di Vite"
 voto: 40
+produttore: "Bruna"
+negozio: "Vinitaly 2026, Verona"
 sommario: "Le Russeghine di Bruna è il cru del Pigato ligure. Idrolisi e legno, concentrazione vera, bocca con grip e tensione. Tra i migliori della batteria a Vinitaly 2026"
 copertina: "/img/2026/05/bruna-pigato-le-russeghine-riviera-ligure-di-ponente-scaled.webp"
 slug: "bruna-pigato-le-russeghine-riviera-ligure-di-ponente"

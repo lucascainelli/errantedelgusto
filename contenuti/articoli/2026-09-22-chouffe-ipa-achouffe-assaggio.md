@@ -5,6 +5,7 @@ categorie: ["Sete"]
 tag: ["achouffe", "belgio", "birra belga", "birra da supermercato", "brasserie d'achouffe", "ipa"]
 rubrica: "Sete"
 voto: 40
+produttore: "Brasserie d'Achouffe"
 sommario: "IPA belga da 750 ml e 9 gradi a 4,40 euro. Schiuma che tiene, naso di luppolo amaro, alcol invisibile e un sorso che chiama il successivo"
 copertina: "/img/2026/09/chouffe-ipa-nel-bicchiere-scaled.webp"
 slug: "chouffe-ipa-achouffe-assaggio"

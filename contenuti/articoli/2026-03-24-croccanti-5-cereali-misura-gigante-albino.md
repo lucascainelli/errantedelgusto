@@ -7,6 +7,7 @@ rubrica: "Essenza di Grano"
 voto: 40
 produttore: "Misura"
 negozio: "Gigante di Albino Bergamo"
+data_assaggio: 2026-01-31
 sommario: "Un assaggio pericolosamente stuzzicante al Gigante di Albino: i Croccanti ai 5 Cereali Misura. Quando la semplicità dei semi e la croccantezza raggiungono vette inaspettate."
 copertina: "/img/2026/02/gigante-misura-scaled.webp"
 slug: "croccanti-5-cereali-misura-gigante-albino"

@@ -7,6 +7,7 @@ rubrica: "Tesori della Terra"
 voto: 50
 produttore: "Azienda Agricola Al Berlinghetto Brescia"
 negozio: "Azienda Agricola Al Berlinghetto"
+data_assaggio: 2023-03-16
 sommario: "Salumi Al Berlinghetto, Brescia: l'odore degli animali all'arrivo è già un buon segnale. Salumi ben fatti e curati"
 copertina: "/img/2026/10/salumi-al-berlinghetto-brescia-scaled.webp"
 slug: "salumi-al-berlinghetto-brescia"

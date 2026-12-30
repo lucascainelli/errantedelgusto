@@ -5,6 +5,8 @@ categorie: ["Piccoli Morsi"]
 tag: ["fast food", "manhattan", "mcdonald's", "new york", "quarter pounder"]
 rubrica: "Piccoli Morsi"
 voto: 30
+produttore: "McDonald's"
+negozio: "McDonald's, Manhattan"
 sommario: "McDonald's a Manhattan: Quarter Pounder with Cheese, patatine, bibita. Identico a Bergamo. Identico ovunque. Voto 30"
 copertina: "/img/2026/05/mcdonalds-manhattan-quarter-pounder-new-york-e1778423660286.webp"
 slug: "mcdonalds-manhattan-quarter-pounder"

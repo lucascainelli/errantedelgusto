@@ -5,6 +5,8 @@ categorie: ["Piccoli Morsi"]
 tag: ["biscotto", "ciambella", "industriale", "nuvola zero", "senza glutine", "senza zuccheri", "tuttofood"]
 rubrica: "Piccoli Morsi"
 voto: 20
+produttore: "Nuvola Zero"
+negozio: "Tuttofood 2026, Milano"
 sommario: "Ciambella Zero di Nuvola Zero con granella di fave di cacao: la foto in confezione non corrisponde al contenuto. Zero sapore, zero persistenza"
 copertina: "/img/2026/10/ciambella-zero-nuvola-zero-confezione-scaled-e1791561803171.webp"
 slug: "ciambella-zero-nuvola-zero-assaggio"
