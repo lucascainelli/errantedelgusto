@@ -1,12 +1,11 @@
 ---
 titolo: "Il 2026 dell'Errante: sette sessanta da portarsi nell'anno nuovo"
 data: 2026-12-31T05:00:00
-bozza: true
-categorie: ["Leggi Mangia Bevi"]
+categorie: ["Dolcevita"]
 tag: ["bilancio dell'anno", "classifica 2026", "capodanno", "new york", "pizza"]
 sommario: "Un panino a Manhattan, un cappuccino senza latte fresco, una pizza ad Ardesio: la mini classifica di quello che ho preferito nel 2026"
-copertina: "/img/2026/12/classifica-2026-panino-casa-toscana.webp"
-alt_copertina: "Focaccia fritta nel burro con pepperoni e mozzarella filante, Casa Toscana, Bryant Park, Manhattan"
+copertina: "/img/2026/12/classifica-2026-tavola-capodanno.webp"
+alt_copertina: "Tavola di Capodanno illustrata: focaccia con pepperoni e mozzarella, cappuccino, pizza bianca, vino rosso, pane nero e lenticchie"
 slug: "classifica-errante-del-gusto-2026"
 ---
 
